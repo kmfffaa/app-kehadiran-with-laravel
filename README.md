@@ -49,6 +49,19 @@ Dibangun menggunakan **Laravel 10**, dengan fitur **QR Code untuk identifikasi w
 2. **Instal Dependensi**
    ```bash
    composer install
-npm install && npm run dev
+   npm install && npm run dev
+3. **Salin File .env dan Atur Database**
+   ```bash
+   cp .env.example .env
+   php artisan key:generate
+4. **Migrasi Database**
+   ```bash
+   php artisan migrate --seed
+5. **Jalankan Server Lokal**
+   ```bash
+   php artisan serve
+6.**Akses di browser**
+  ```bash
+  http://localhost:8000
 
 
